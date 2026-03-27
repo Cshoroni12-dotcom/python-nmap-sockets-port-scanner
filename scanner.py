@@ -1,6 +1,6 @@
 import nmap
 nm = nmap.PortScanner()
-target = "45.33.32.156"
+target = "45.33.32.156" #scanes the nmap .org(perm)
 options = "-sV -sC scan_results"
 nm.scan(target, arguments=options)
 for host in nm.all_hosts():
